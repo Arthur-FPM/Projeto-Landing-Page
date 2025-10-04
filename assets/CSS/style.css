@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.icons img {
+    cursor: pointer;
+}
+
+section {
+    max-width: 1730px;
+    margin: auto;
+    padding: 120px 120px;
+}
+
+header {
+    max-width: 1730px;
+    margin: auto;
+    padding: 40px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav,
+header nav ul {
+    display: flex;
+    gap: 51px;
+    align-items: center;
+}
+
+header nav ul li a {
+    color: #797979;
+    font-size: 18px;
+}
+
+header nav ul li:first-child a {
+    color: #000000;
+    font-weight: 600;
+}
+
+header button {
+    background-color: #A36FFF;
+    border-radius: 10px;
+    padding: 13px 35px;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.home .content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 600px;
+}
+
+.home .content h1 {
+    color: #2F3333;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 70px;
+}
+
+.home .content p {
+    color: #2F3333;
+    font-size: 28px;
+    line-height: 38px;
+}
+
+.home .content button {
+    background-color: #3700FF;
+    border-radius: 10px;
+    padding: 18px 63px;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 24px;
+    width: fit-content;
+}
+
+.portfólio h2 {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+    margin-bottom: 109px;
+    max-width: 1019px;
+}
+
+.portfólio .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 50px;
+}
+
+.portfólio .cards .card {
+    width: 430px;
+}
+
+.portfólio .cards .card img {
+    width: 100%;
+    display: block;
+}
+
+.portfólio .cards .card p {
+    margin-top: 25px;
+    color: #383838;
+}
+
+.portfólio .cards .card .bold-spam {
+    font-weight: 700;
+    color: #000000;
+}
+
+.about {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.about * {
+    max-width: 1730px;
+    margin: auto;
+    padding: 0 120px;
+}
+
+.about h2 {
+    font-weight: 400;
+    text-transform: capitalize;
+    margin-bottom: 29px;
+    padding-top: 0;
+}
+
+.about .content h3 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 55px;
+}
+
+.about .content button {
+    background-color: #FFFFFF;
+    color: #000000;
+    border-radius: 10px;
+    padding: 18px 63px;
+    border: none;
+    font-weight: 700;
+    font-size: 24px;
+    width: fit-content;
+}
+
+footer {
+    background-color: #000000;
+    max-width: 1730px;
+    margin: auto;
+    padding: 50px 120px;
+    border-top: 1px solid #797979;
+    color: #797979;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .icons {
+    display: flex;
+    gap: 30px;
+}
